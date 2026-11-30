@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: chronoroute
+Version: 0.1.0
+Summary: Risk-Aware Predictive Dispatch & Dynamic Re-Optimization Engine
+Requires-Python: >=3.11
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.2
+Requires-Dist: pyarrow>=15.0
+Requires-Dist: lightgbm>=4.3
+Requires-Dist: ortools>=9.9
+Requires-Dist: pydantic>=2.6
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn>=0.27
+Requires-Dist: requests>=2.31
+Requires-Dist: pytest>=8.0
